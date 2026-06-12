@@ -11,7 +11,7 @@
     "dev:backend": "cd backend && npm run dev"
   },
   "devDependencies": {
-    "tsx": "^4.20.6",
+    "tsx": "^4.22.4",
     "vitest": "^4.1.2"
   },
   "dependencies": {
